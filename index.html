@@ -130,7 +130,7 @@
     .couple.section-in-view .couple-person:after{animation-delay:1.8s}
     @keyframes couple-detail-glow{50%{opacity:.95;filter:drop-shadow(0 0 7px #d8b66c)}}
     .portrait{width:180px;height:180px;margin:0 auto 17px;border:5px solid #fff;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--gold),0 9px 22px #101b3c20;transition:transform .65s cubic-bezier(.2,.7,.25,1),box-shadow .45s ease}
-    .portrait-bride{object-position:50% 50%}
+    .portrait-bride{object-position:50% 25%}
     .couple-person:hover .portrait{transform:scale(1.045);box-shadow:0 0 0 3px #d8b66c8c,0 13px 28px #101b3c28}
     .couple h3{margin:0;color:var(--navy);font-family:"Allura","Great Vibes",cursive;font-size:clamp(39px,5vw,49px);font-weight:400}
     .couple-role{display:block;margin:0 0 12px;color:#94763d;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
@@ -199,14 +199,14 @@
     .gallery-slider{position:relative;max-width:1000px;margin:auto}
     .gallery-track{display:flex;align-items:center;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:28px 18% 38px;perspective:1000px;scrollbar-width:none}
     .gallery-track::-webkit-scrollbar{display:none}
-    .gallery-slide{position:relative;min-width:min(330px,58vw);height:520px;overflow:hidden;scroll-snap-align:center;border:10px solid #fff;border-radius:165px 165px 28px 28px;background:#ddd;box-shadow:0 18px 38px #25233a38,0 0 0 1px #d8b66c66;transform:scale(.82) translateZ(-40px);opacity:.52;filter:saturate(.82);transition:.45s cubic-bezier(.2,.7,.25,1)}
+    .gallery-slide{position:relative;min-width:min(400px,76vw);height:520px;overflow:hidden;scroll-snap-align:center;border:10px solid #fff;border-radius:165px 165px 28px 28px;background:#ddd;box-shadow:0 18px 38px #25233a38,0 0 0 1px #d8b66c66;transform:scale(.82) translateZ(-40px);opacity:.52;filter:saturate(.82);transition:.45s cubic-bezier(.2,.7,.25,1)}
     .gallery-slide.active{z-index:3;transform:scale(1.02) translateY(-8px) translateZ(35px);opacity:1;filter:none}
-    .gallery-slide.neighbor{z-index:1;opacity:.58;filter:blur(2.2px) saturate(.75);transform:scale(.82) translateZ(-30px)}
+    .gallery-slide.neighbor{z-index:1;opacity:.78;filter:saturate(.82);transform:scale(.82) translateZ(-30px)}
     .gallery-slide img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
-    .gallery-slide:nth-child(2) img{object-position:50% 52%}
-    .gallery-slide:nth-child(3) img{object-position:50% 32%}
-    .gallery-slide:nth-child(4) img{object-position:50% 28%}
-    .gallery-slide:nth-child(5) img{object-position:50% 35%}
+    .gallery-couple{object-position:50% 32%!important}
+    .gallery-couple-wide{object-position:50% 38%!important}
+    .gallery-detail{object-position:50% 50%!important}
+    .gallery-bride{object-position:50% 24%!important}
     .gallery-slide:after{position:absolute;inset:0;border:1px solid #d8b66c88;border-radius:inherit;content:"";pointer-events:none}
     .gallery-caption{position:absolute;right:14px;bottom:14px;left:14px;padding:12px 14px;border-radius:16px;background:linear-gradient(90deg,#101b3ccc,#101b3c88);color:white;font-family:"Cormorant Garamond",serif;font-size:16px;text-align:center;backdrop-filter:blur(5px)}
     .gallery-dots{display:flex;justify-content:center;gap:7px;margin-top:-16px}
@@ -483,7 +483,7 @@
       .seconds-heart{top:0;right:auto;bottom:auto;left:50%;width:94px;height:96px;margin-left:-47px}
       .gallery-track{gap:10px;padding:16px 15% 26px}
       .gallery-slide{min-width:70vw;height:min(115vw,430px);border-width:6px;border-radius:48% 48% 10px 10px}
-      .gallery-slide.neighbor{opacity:.42;filter:blur(2.6px) saturate(.68);transform:scale(.76) translateZ(-35px)}
+      .gallery-slide.neighbor{opacity:.72;filter:saturate(.78);transform:scale(.76) translateZ(-35px)}
       .venue-card{grid-template-columns:minmax(0,1fr)}
       .venue-copy{padding:34px 25px}
       .venue-map,.venue-map iframe{min-height:300px}
@@ -589,9 +589,9 @@
       <span class="couple-bloom couple-bloom-ten" aria-hidden="true">❁</span>
       <div class="heading"><div class="eyebrow">A beautiful beginning</div><h2>Meet the couple</h2><p>Two hearts, one journey, and a lifetime of memories waiting to be made.</p></div>
       <div class="couple-grid">
-        <div class="couple-person"><img class="portrait portrait-bride" src="assets/nancy%201.jpeg" alt="Portrait of Sanjana Bandil" loading="lazy"><span class="couple-role">Bride</span><h3>Sanjana Bandil</h3><p class="couple-parents"><strong>Daughter of</strong>Mr. Madhan Lal Bandil<br>&amp; Mrs. Bhavana Bandil</p></div>
+        <div class="couple-person"><img class="portrait portrait-bride" src="assets/Portrait%20of%20Sanjana%20Bandil-2.jpeg" alt="Portrait of Sanjana Bandil" loading="lazy"><span class="couple-role">Bride</span><h3>Sanjana Bandil</h3><p class="couple-parents"><strong>Daughter of</strong>Mr. Madhan Lal Bandil<br>&amp; Mrs. Bhavana Bandil</p></div>
         <div class="amp" aria-hidden="true">&amp;</div>
-        <div class="couple-person"><img class="portrait" src="assets/Arpit1.jpeg" alt="Portrait of Sudhanshu Gupta" loading="lazy"><span class="couple-role">Groom</span><h3>Sudhanshu Gupta</h3><p class="couple-parents"><strong>Son of</strong>Mr. Anil Gupta<br>&amp; Mrs. Babli Gupta</p></div>
+        <div class="couple-person"><img class="portrait" src="assets/Portrait%20of%20Sudhanshu%20Gupta.jpeg" alt="Portrait of Sudhanshu Gupta" loading="lazy"><span class="couple-role">Groom</span><h3>Sudhanshu Gupta</h3><p class="couple-parents"><strong>Son of</strong>Mr. Anil Gupta<br>&amp; Mrs. Babli Gupta</p></div>
       </div>
     </section>
 
@@ -638,11 +638,10 @@
       <div class="heading"><div class="eyebrow">Love in every moment</div><h2>Celebrating together</h2><p>A little inspiration for the beautiful memories we'll make together.</p></div>
       <div class="gallery-slider">
         <div class="gallery-track" id="gallery-track">
-          <figure class="gallery-slide"><img src="assets/gallary2.jpeg" alt="Sudhanshu and Sanjana holding hands" loading="lazy"><figcaption class="gallery-caption">A lifetime of love</figcaption></figure>
-          <figure class="gallery-slide"><img src="assets/gallary1.jpeg" alt="Sudhanshu and Sanjana sitting together" loading="lazy"><figcaption class="gallery-caption">Together in every moment</figcaption></figure>
-          <figure class="gallery-slide"><img src="assets/Arpit1.jpeg" alt="Sudhanshu portrait" loading="lazy"><figcaption class="gallery-caption">Every moment with you</figcaption></figure>
-          <figure class="gallery-slide"><img src="assets/nancy%201.jpeg" alt="Sanjana portrait" loading="lazy"><figcaption class="gallery-caption">Our beautiful story</figcaption></figure>
-          <figure class="gallery-slide"><img src="assets/gallary3.jpeg" alt="Sanjana and Sudhanshu wedding rings" loading="lazy"><figcaption class="gallery-caption">Two hearts, forever</figcaption></figure>
+          <figure class="gallery-slide"><img class="gallery-couple" src="assets/WhatsApp%20Image%202026-12-23%20at%2012.51.58%20PM.jpeg" alt="Sudhanshu and Sanjana together" loading="lazy"><figcaption class="gallery-caption">A lifetime of love</figcaption></figure>
+          <figure class="gallery-slide"><img class="gallery-couple-wide" src="assets/WhatsApp%20Image%202026-12-23%20at%201.25.10%20PM.jpeg" alt="Sudhanshu and Sanjana at their celebration" loading="lazy"><figcaption class="gallery-caption">Together in every moment</figcaption></figure>
+          <figure class="gallery-slide"><img class="gallery-detail" src="assets/WhatsApp%20Image%202026-12-23%20at%2012.51.59%20PM.jpeg" alt="Sudhanshu and Sanjana close together" loading="lazy"><figcaption class="gallery-caption">Every moment with you</figcaption></figure>
+          <figure class="gallery-slide"><img class="gallery-bride" src="assets/WhatsApp%20Image%202026-12-23%20at%201.25.09%20PM.jpeg" alt="Sanjana portrait" loading="lazy"><figcaption class="gallery-caption">Our beautiful story</figcaption></figure>
         </div>
         <div class="gallery-dots" aria-label="Choose gallery photo"></div>
       </div>
